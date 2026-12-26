@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Кав'ярня "Тепла кава"</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <div class="logo">🍵 Тепла кава</div>
+            <button id="menuButton" class="menu-button">☰</button>
+            <nav id="navigation">
+                <a href="#home">Головна</a><a href="#about">Про нас</a><a href="#menu">Меню</a><a href="#contacts">Контакти</a>
+            </nav>
+        </header>
+        <main>
+            <section class="welcome" id="home">
+                <div class="welcome-text">
+                    <h1>Лвскаво просимо<br>до нашої кав'ярні!</h1>
+                    <p>Тут на вас чекає смачна кава та солодощі</p>
+                    <a class="main-button" href="#menu">Меню</a>
+                </div>
+                <img src="banner.jpg" alt="банер кав'ярні">
+            </section>
+            <section class="about" id="about">
+                <h2>Про кав'ярню</h2>
+                <p>"Тепла кава" - це невелика затишна кав'ярня, у якій можна відпочити, зустрітися з друзями або просто випити кави</p>
+                <p>Ми готуємо каву з любов'ю та пропонуємо свіжі десерти</p>
+            </section>
+            <section class="menu-section" id="menu">
+                <h2>Меню</h2>
+                <p>Обери щось смачненьке для себе😋</p>
+                <div class="buttons">
+                    <button class="filter active" data-type="all">Усі</button>
+                    <button class="filter" data-type="coffee">Кава</button>
+                    <button class="filter" data-type="sweet">Десерти</button>
+                </div>
+                <div class="products">
+                    <div class="product" data-category="coffee">
+                        <img src="cappuccino.jpg" alt="Капучіно">
+                        <h3>Капучіно</h3>
+                        <p>Кава з ніжною молочною пінкою</p>
+                        <b>80 грн</b>
+                    </div>
+                    <div class="product" data-category="coffee">
+                        <img src="latte.jpg" alt="Лате">
+                        <h3>Лате</h3>
+                        <p>Ніжний кавовий напій з молоком</p>
+                        <b>90 грн</b>
+                    </div>
+                    <div class="product" data-category="sweet">
+                        <img src="choco-cake.jpg" alt="Шоколадний торт">
+                        <h3>Шоколадний торт</h3>
+                        <p>Смачний десерт для гарного настрою</p>
+                        <b>110 грн</b>
+                    </div>
+                    <div class="product" data-category="sweet">
+                        <img src="croissant.jpg" alt="Круасан">
+                        <h3>Круасан</h3>
+                        <p>Свіжа та хрустка випічка</p>
+                        <b>65 грн</b>
+                    </div>
+                </div>
+            </section>
+            <section class="contact-block">
+                <h2>Завітайте до нас!</h2>
+                <p>Будемо раді бачити вас у нашій кав'ярні</p>
+                <a class="main-button" href="#contacts">Контакти</a>
+            </section>
+        </main>
+        <footer id="contacts">
+            <h3>🍵 Тепла кава</h3>=
+            <p>Адреса: м. Ужгород</p>
+            <p>Графік роботи: щодня з 9:00 до 20:00</p>
+            <p>Телефон: +380954738117</p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
